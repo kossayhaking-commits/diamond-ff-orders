@@ -22,7 +22,7 @@ export default {
     try {
       const { credential, email, playerId, packageName } = await request.json();
 
-      if (!credential  !playerId  !packageName) {
+       if (!credential  !playerId  !packageName) {
         return new Response(JSON.stringify({ error: "بيانات الطلب ناقصة." }), {
           status: 400,
           headers: { ...corsHeaders, "Content-Type": "application/json" },
